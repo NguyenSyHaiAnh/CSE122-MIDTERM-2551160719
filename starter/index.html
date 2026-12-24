@@ -28,75 +28,94 @@
     <button class="btn btn-outline-success px-3 flex-shrink-2" id="cart-btn"><a href="#cart" class="text-decoration-none text-success"><b>Giỏ hàng</b></a><span class="badge rounded-pill bg-success ms-2 align-middle" id="cart-count">0</span></a></button>
     </div>
       </header>
+
+
+
+
     <main>
-      <section id="hero">
+      <section id="hero" class="hero-banner text-white">
         <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
-        <h1>Nâng cao sức khỏe, sống năng động hơn</h1>
-        <p>Gym &middot; Yoga &middot; PT cá nhân</p>
-        <button type="button" class="btn btn-success">khám phá gói tập →</button>
+      <div class="container py-5">
+      <div class="col-lg-6 py-lg-5">
+      <h1 class="display-5 fw-bold mb-3">Nâng cao sức khỏe, sống năng động hơn</h1>
+      <p class="lead mb-4">Gym &middot; Yoga &middot; PT cá nhân.</p>
+      <a href="#catalog" class="btn btn-success btn-lg px-4">Khám phá gói tập &rarr;</a>
       </section>
-      <section id="catalog" display="flex" >
+
+
+      <section id="catalog" class="py-5 bg-white">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title fw-bold mb-2">Gói tập nổi bật</h2>
+        <p class="px-1 link-success fw-medium border-bottom border-3 border-success rounded-0 size=sm"></p>
+      </div>
         <!-- TODO: 3 cards theo mockup.png -->
-        <div class="card" style="width: 18rem">
+       <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center gap-3">
+        <div class="card" style="width: 20rem">
           <img src="assets/images/item-01.jpg" class="card-img-top" alt="quả tạ" />
           <div class="card-body">
-            <h2 class="card-title">Gói Gym cơ bản</h2>
+            <h4 class="card-title">Gói Gym cơ bản</h4>
             <p class="card-text">
             Tập luyện tại phòng gym hiện đại
             </p>
-            <strong>699.000 đ</strong>
-            <br>
-            <a href="#cart" class="btn btn-success"type="button" id="cart-count" onClick="addToCart()">+ Thêm vào giỏ</a>
+            <p style="color: green; font-weight: bold; font-size: 1.25rem;">699.000 đ</p>
+            <a href="#cart" class="btn btn-success w-100" type="button" id="cart-count" onClick="addToCart()" justify-content="center">+ Thêm vào giỏ</a>
           </div>
         </div>
-            <div class="card" style="width: 18rem">
+            <div class="card" style="width: 20rem">
           <img src="assets/images/item-02.jpg" class="card-img-top" alt="yoga" />
           <div class="card-body">
-            <h2 class="card-title">Gói Yoga thư giãn</h2>
+            <h4 class="card-title">Gói Yoga thư giãn</h4>
             <p class="card-text">
             Cân bằng cơ thể và giảm căng thẳng
             </p>
-            <strong >799.000 đ</strong>
-            <br>
-            <a href="#cart" class="btn btn-success"type="button" id="cart-count" onClick="addToCart()">+ Thêm vào giỏ</a>
+            <p style="color: green; font-weight: bold; font-size: 1.25rem;">799.000 đ</p>
+            <a href="#cart" class="btn btn-success w-100" type="button" id="cart-count" onClick="addToCart()" justify-content="center">+ Thêm vào giỏ</a>
           </div>
         </div>
-            <div class="card" style="width: 18rem">
+            <div class="card" style="width: 20rem">
           <img src="assets/images/item-03.jpg" class="card-img-top" alt="yoga" />
           <div class="card-body">
-            <h2 class="card-title">Gói PT cá nhân</h2>
+            <h4 class="card-title">Gói PT cá nhân</h4>
             <p class="card-text">
             Huấn luyện 1:1 theo mục tiêu riêng
             </p>
-            <strong >1.990.000 đ</strong>
-            <br>
-            <a href="#cart" class="btn btn-success"type="button" id="cart-count" onClick="addToCart()">+ Thêm vào giỏ</a>
+            <p style="color: green; font-weight: bold; font-size: 1.25rem;">1.990.000 đ</p>
+            <a href="#cart" class="btn btn-success w-100" type="button" id="cart-count" onClick="addToCart()" justify-content="center">+ Thêm vào giỏ</a>
           </div>
         </div>
+      </div>
       </section>
       <section id="cart">
         <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
-
+      <p style="color: green; font-weight: bold; font-size: 1.25rem;">Giỏ hàng của bạn</p>
       </section>
-      <section id="checkout">
+
+
+        <section id="checkout">
         <!-- TODO: Form thông tin khách hàng -->
-         <div>
-            <h2>Thông tin đăng ký</h2>
-         </div>
-        <div class="mb-3">
-        <label for="exampleFormControlInput1" class="form-label">Họ và tên *</label>
-        <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Nhập họ và tên">
+        <div>
+        <h2>Thông tin đăng ký</h2>
         </div>
         <div class="mb-3">
-        <label for="exampleFormControlInput1" class="form-label">Email *</label>
-        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+        <label for="full-name" class="form-label">Họ và tên *</label>
+        <input type="text" class="form-control" id="full-name" placeholder="Nhập họ và tên">
         </div>
         <div class="mb-3">
-        <label for="exampleFormControlInput1" class="form-label">Số điện thoại *</label>
-        <input type="number" class="form-control" id="exampleFormControlInput1" placeholder="Nhập 10 chữ số">
+        <label for="email" class="form-label">Email *</label>
+        <input type="email" class="form-control" id="email" placeholder="name@example.com">
         </div>
+        <div class="mb-3">
+        <label for="phone" class="form-label">Số điện thoại *</label>
+        <input type="number" class="form-control" id="phone" placeholder="Nhập 10 chữ số">
+        </div>
+      </span>
       </section>
     </main>
+
+
+
+
     <footer id="contact" class="site-footer">
       <!-- TODO: Thương hiệu, liên hệ, CSE122 -->
     <div class="container">
