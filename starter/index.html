@@ -86,16 +86,34 @@
         </div>
       </div>
       </section>
-      <section id="cart">
-        <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
-      <p style="color: green; font-weight: bold; font-size: 1.25rem;">Giỏ hàng của bạn</p>
-      </section>
-
-
         <section id="checkout-form" class="py-5 bg-light">
         <!-- TODO: Form thông tin khách hàng -->
        <div class="container">
         <div class="row g-4 align-items-start">
+
+        <section id="cart" class="col-lg-7">
+          <div class="cart-panel bg-white rounded-4 shadow-sm p-4 p-md-5">
+            <h2 class="h4 fw-bold text-success mb-3">Giỏ hàng của bạn</h2>
+            <div class="table-responsive">
+              <table class="table align-middle cart-table mb-0">
+                <thead>
+                  <tr>
+                    <th scope="col">Gói tập</th>
+                    <th scope="col">Đơn giá</th>
+                    <th scope="col">Số tháng</th>
+                    <th scope="col">Thành tiền</th>
+                    <th scope="col"><span class="visually-hidden">Thao tác</span></th>
+                  </tr>
+                </thead>
+                <tbody id="cart-items"></tbody>
+              </table>
+            </div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 pt-3">
+              <button type="button" class="btn btn-outline-secondary btn-sm" id="clear-cart" onclick="clearCart()">Xóa giỏ hàng</button>
+              <p class="cart-total mb-0">Tổng tiền: <span id="cart-total">0 đ</span></p>
+            </div>
+          </div>
+        </section>
 
         <section id="checkout" class="col-lg-5 order-lg-2">
         <div class="bg-white rounded-4 shadow-sm p-4 p-md-5">
@@ -116,6 +134,9 @@
         <button type="submit" class="btn btn-success w-100">Đăng ký</button>
       </div>
     </form>
+      </section>
+      </div>
+       </div>
       </section>
     </main>
 
