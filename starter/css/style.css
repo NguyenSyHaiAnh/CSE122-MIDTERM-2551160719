@@ -1,1 +1,13 @@
 /* Bài thi CSE122: viết CSS tại đây. */
+.hero{
+    background-image:url(/starter/assets/images/banner.jpg)
+}   
+
+.strong{
+    color:green;
+}
+
+a {
+    text-decoration-color: white;
+    background-color: green;
+}

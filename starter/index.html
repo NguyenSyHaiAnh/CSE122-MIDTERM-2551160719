@@ -1,34 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>FitLife</title>
-    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <header id="home">
-        <!-- TODO: Logo, navigation và số lượng trong giỏ -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="home"class="d-flex justify-content-center py-3">
+      <!-- TODO: Logo, navigation và số lượng trong giỏ -->
+      <ul class="nav nav-pills">
+        <li class="nav-item"><a href="#hero" class="nav-link active" aria-current="page">Trang chủ</a></li>
+        <li class="nav-item"><a href="#catalog" class="nav-link">Gói tập</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Liên hệ</a></li>
+      </ul>
     </header>
     <main>
-        <section id="hero">
-            <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
-        </section>
-        <section id="catalog">
-            <!-- TODO: 3 cards theo mockup.png -->
-        </section>
-        <section id="cart">
-            <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
-        </section>
-        <section id="checkout">
-            <!-- TODO: Form thông tin khách hàng -->
-        </section>
+      <section id="hero">
+        <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
+        <h1>Nâng cao sức khỏe, sống năng động hơn</h1>
+        <p>Gym . Yoga . PT cá nhân</p>
+        <button type="button" class="btn btn-success">khám phá gói tập</button>
+      </section>
+      <section id="catalog">
+        <!-- TODO: 3 cards theo mockup.png -->
+        <div class="card" style="width: 18rem">
+          <img src="starter/assets/images/item-01.jpg" class="card-img-top" alt="quả tạ" />
+          <div class="card-body">
+            <h2 class="card-title">Gói Gym cơ bản</h2>
+            <p class="card-text">
+            Tập luyện tại phòng gym hiện đại
+            </p>
+            <strong>699.000 đ</strong>
+            <a href="#" class="btn btn-success">+ Thêm vào giỏ</a>
+          </div>
+        </div>
+        <span>
+            <div class="card" style="width: 18rem">
+          <img src="starter/assets/images/item-02.jpg" class="card-img-top" alt="yoga" />
+          <div class="card-body">
+            <h2 class="card-title">Gói Yoga thư giãn</h2>
+            <p class="card-text">
+            Cân bằng cơ thể và giảm căng thẳng
+            </p>
+            <strong >799.000 đ</strong>
+            <a href="#" class="btn btn-success">+ Thêm vào giỏ</a>
+          </div>
+        </div>
+        </span>
+        <span>
+            <div class="card" style="width: 18rem">
+          <img src="starter/assets/images/item-03.jpg" class="card-img-top" alt="yoga" />
+          <div class="card-body">
+            <h2 class="card-title">Gói PT cá nhân</h2>
+            <p class="card-text">
+            Huấn luyện 1:1 theo mục tiêu riêng
+            </p>
+            <strong >1.990.000 đ</strong>
+            <a href="#" class="btn btn-success">+ Thêm vào giỏ</a>
+          </div>
+        </div>
+        </span>
+      </section>
+      <section id="cart">
+        <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
+
+      </section>
+      <section id="checkout">
+        <!-- TODO: Form thông tin khách hàng -->
+         <div>
+            <h2>Thông tin đăng ký</h2>
+         </div>
+        <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Họ và tên *</label>
+        <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Nhập họ và tên">
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Email *</label>
+        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Số điện thoại *</label>
+        <input type="number" class="form-control" id="exampleFormControlInput1" placeholder="Nhập 10 chữ số">
+        </div>
+      </section>
     </main>
     <footer id="contact">
-        <!-- TODO: Thương hiệu, liên hệ, CSE122 -->
+      <!-- TODO: Thương hiệu, liên hệ, CSE122 -->
+
     </footer>
     <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
     <script src="js/app.js"></script>
-</body>
+  </body>
 </html>
