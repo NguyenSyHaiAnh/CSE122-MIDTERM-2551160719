@@ -1,13 +1,41 @@
 /* Bài thi CSE122: viết CSS tại đây. */
-.hero{
-    background-image:url(/starter/assets/images/banner.jpg)
-}   
-
-.strong{
-    color:green;
+.site-footer {
+  --footer-bg: rgb(0, 49, 0);
+  --footer-border: rgb(54, 54, 54);
+  background-color: var(--footer-bg);
+  color: white;
+  padding: 1.5rem 0 1rem;
 }
 
-a {
-    text-decoration-color: white;
-    background-color: green;
+.site-footer__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.site-footer__text,
+.site-footer__links {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 0;
+}
+
+.site-footer__links a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-footer__links a:hover,
+.site-footer__links a:focus-visible {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+
+.site-footer__copyright {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.72);
+  text-align: center;
+  margin-bottom: 0;
 }
