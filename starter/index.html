@@ -92,24 +92,30 @@
       </section>
 
 
-        <section id="checkout">
+        <section id="checkout-form" class="py-5 bg-light">
         <!-- TODO: Form thông tin khách hàng -->
-        <div>
-        <h2>Thông tin đăng ký</h2>
-        </div>
+       <div class="container">
+        <div class="row g-4 align-items-start">
+
+        <section id="checkout" class="col-lg-5 order-lg-2">
+        <div class="bg-white rounded-4 shadow-sm p-4 p-md-5">
+          <h2 class="h4 fw-bold text-success mb-4">Thông tin đăng ký</h2>
+  <form>
         <div class="mb-3">
-        <label for="full-name" class="form-label">Họ và tên *</label>
+        <label for="full-name" class="form-label"><b>Họ và tên *</b></label>
         <input type="text" class="form-control" id="full-name" placeholder="Nhập họ và tên">
         </div>
         <div class="mb-3">
-        <label for="email" class="form-label">Email *</label>
+        <label for="email" class="form-label"><b>Email *</b></label>
         <input type="email" class="form-control" id="email" placeholder="name@example.com">
         </div>
         <div class="mb-3">
-        <label for="phone" class="form-label">Số điện thoại *</label>
-        <input type="number" class="form-control" id="phone" placeholder="Nhập 10 chữ số">
+        <label for="phone" class="form-label"><b>Số điện thoại *</b></label>
+        <input type="tel" class="form-control" id="phone" placeholder="Nhập 10 chữ số">
         </div>
-      </span>
+        <button type="submit" class="btn btn-success w-100">Đăng ký</button>
+      </div>
+    </form>
       </section>
     </main>
 
